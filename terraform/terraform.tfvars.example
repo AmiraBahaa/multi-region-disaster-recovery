@@ -1,0 +1,6 @@
+primary_region   = "us-east-1"
+secondary_region = "eu-west-1"
+project_name     = "multi-region-dr"
+environment      = "prod"
+domain_name      = "yourdomain.com"
+app_subdomain    = "app"
